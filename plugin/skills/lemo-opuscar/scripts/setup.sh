@@ -8,6 +8,9 @@
 # The library is a sparse clone of the main branch: guides, core/ tools and every STYLE.md. Big assets: tools/fetch.sh.
 # LEMO_OPUSCAR_HOME = where the library lives (default: the clone you stand in, else ~/lemo-opuscar).
 set -e
+# Local adaptation: prefer the user's fork clone and fork remote.
+: "${LEMO_OPUSCAR_HOME:=$HOME/Documents/GitHub/lemo-opuscar}"
+: "${LEMO_OPUSCAR_REPO:=git@github.com:johnsummer2026/lemo-opuscar.git}"
 REPO=${LEMO_OPUSCAR_REPO:-https://github.com/lemomo-ai/lemo-opuscar.git}
 
 # 1. Which library: $LEMO_OPUSCAR_HOME, else the clone we are standing in, else ~/lemo-opuscar
